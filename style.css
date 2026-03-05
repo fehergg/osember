@@ -1,0 +1,43 @@
+body {
+    background-color: #FFE4B5;
+    color: #000080;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+}
+
+.centered {
+    text-align: center;
+}
+
+.left {
+    text-align: left;
+}
+
+.neander, .ember, .rajz  {
+    border: 1px solid #000080;
+}
+
+hr {
+    width: 400px;
+    margin: 20px auto;
+}
+
+table {
+    width: 700px;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+td {
+    padding: 10px;
+    vertical-align: top;
+}
+
+.link-bottom {
+    text-align: left;
+    margin-top: 20px;
+}
+
